@@ -1,5 +1,49 @@
+# dependencies
 node_modules/
+
+# Expo (restored from b7b1ba2; 8faff8a had dropped these)
+.expo/
 dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env
+.env.*
+!.env.example
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+app-example
+
+# generated native folders
+/ios
+/android
+
+# build and local caches (kept from 8faff8a)
 build/
 .next/
 out/
@@ -8,10 +52,6 @@ venv/
 .venv/
 __pycache__/
 *.pyc
-.env
-.env.*
-!.env.example
 *.log
-.DS_Store
 coverage/
 .cache/
